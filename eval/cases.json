@@ -1,0 +1,1244 @@
+{
+ "version": 1,
+ "note": "d = رسائل استخدمتها في التطوير. t = رسائل كتبتها بعد التطوير الأول وظهرت بيها أخطاء عامة اتصلحت. f = رسائل كتبتها بعد ما وقفت المحرّك واتشغّل عليها مرة واحدة. h = رسائل صعبة اتعمدت فيها المشاكل اللي بتحصل فعلا (فويس نوت، مفيش فواصل، دولار، خصم، نطاق كميات) واتشغّل عليها مرة واحدة كمان.",
+ "cases": [
+  {
+   "id": "d01",
+   "split": "dev",
+   "text": "السلام عليكم\nعايزين ٣ كراتين شاحن سامسونج 25 وات بـ ٤٥٠\nو ٢ علب كابل تايب سي ١٢٠ جنيه\nوصلات 10 ب 25",
+   "lines": [
+    {
+     "name": "شاحن سامسونج 25 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 120
+    },
+    {
+     "name": "وصلات",
+     "qty": 10,
+     "unit": null,
+     "unitPrice": 25
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d02",
+   "split": "dev",
+   "text": "3 carton TWS-F9 b 380\n2 box cable type c 60 egp",
+   "lines": [
+    {
+     "name": "TWS-F9",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 380
+    },
+    {
+     "name": "cable type c",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 60
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d03",
+   "split": "dev",
+   "text": "تلات كراتين لمبات ليد ١٢ وات ب ٢٢٠\nخمس علب فيشة ٣ برونج ٤٠ جنيه",
+   "lines": [
+    {
+     "name": "لمبات ليد 12 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 220
+    },
+    {
+     "name": "فيشة 3 برونج",
+     "qty": 5,
+     "unit": "box",
+     "unitPrice": 40
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d04",
+   "split": "dev",
+   "text": "محتاج ٢ دستة سكرين ١١ برو ١٥٠، و ١٠ باكيت جراب ايفون ١٣ ب ٣٥",
+   "lines": [
+    {
+     "name": "سكرين 11 برو",
+     "qty": 2,
+     "unit": "dozen",
+     "unitPrice": 150
+    },
+    {
+     "name": "جراب ايفون 13",
+     "qty": 10,
+     "unit": "pack",
+     "unitPrice": 35
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d05",
+   "split": "dev",
+   "text": "كرتونة ونص شاشة ايباد ٩ بـ ٨٥٠",
+   "lines": [
+    {
+     "name": "شاشة ايباد 9",
+     "qty": 1.5,
+     "unit": "carton",
+     "unitPrice": 850
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d06",
+   "split": "dev",
+   "text": "٣ كراتين باور بانك ١٠٠٠٠ بـ ٦٥٠\n٢ علبة شاحن ايفون ٢٥٠\nالتوصيل علينا\nالاجمالي ٢٤٥٠",
+   "lines": [
+    {
+     "name": "باور بانك 10000",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 650
+    },
+    {
+     "name": "شاحن ايفون",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 250
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d07",
+   "split": "dev",
+   "text": "LG-450 مروحة ٢ بـ ٩٠٠\nHS-101 سماعة ٥ بـ ١٨٠",
+   "lines": [
+    {
+     "name": "LG-450 مروحة",
+     "qty": 2,
+     "unit": null,
+     "unitPrice": 900
+    },
+    {
+     "name": "HS-101 سماعة",
+     "qty": 5,
+     "unit": null,
+     "unitPrice": 180
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d08",
+   "split": "dev",
+   "text": "١ كرتونة ريسيفر ٤K بـ ١٬٢٠٠ ج.م",
+   "lines": [
+    {
+     "name": "ريسيفر 4K",
+     "qty": 1,
+     "unit": "carton",
+     "unitPrice": 1200
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d09",
+   "split": "dev",
+   "text": "شاحن ٣٠ وات بـ ٢٢٠ ولا ٢٥٠؟",
+   "lines": [
+    {
+     "name": "شاحن 30 وات",
+     "qty": null,
+     "unit": null,
+     "unitPrice": null
+    }
+   ],
+   "note": "السعر مكتوب كسؤال بين رقمين، المفروض يترفض مش يختار واحد"
+  },
+  {
+   "id": "d10",
+   "split": "dev",
+   "text": "عايزين نفس طلبية المرة اللي فاتت",
+   "lines": [],
+   "note": "مفيش أرقام ولا أصناف، كله ملاحظة"
+  },
+  {
+   "id": "d11",
+   "split": "dev",
+   "text": "٢ كرتونة كابل HDMI ٥ متر\n١٠ علب وصلة USB",
+   "lines": [
+    {
+     "name": "كابل HDMI 5 متر",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": null
+    },
+    {
+     "name": "وصلة USB",
+     "qty": 10,
+     "unit": "box",
+     "unitPrice": null
+    }
+   ],
+   "note": "مفيش أسعار خالص"
+  },
+  {
+   "id": "d12",
+   "split": "dev",
+   "text": "٢ درزن ساعة كاسيو بـ ٣٦٠٠\n٣ شكاير كابل شبكة ٣٠٥",
+   "lines": [
+    {
+     "name": "ساعة كاسيو",
+     "qty": 2,
+     "unit": "dozen",
+     "unitPrice": 3600
+    },
+    {
+     "name": "كابل شبكة",
+     "qty": 3,
+     "unit": "sack",
+     "unitPrice": 305
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d13",
+   "split": "dev",
+   "text": "لو سمحت محتاج ٢ كرتونة مكواة بخار بـ ٣٢٠ و ٦ علب مروحة صغيرة بـ ٤٨٠",
+   "lines": [
+    {
+     "name": "مكواة بخار",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 320
+    },
+    {
+     "name": "مروحة صغيرة",
+     "qty": 6,
+     "unit": "box",
+     "unitPrice": 480
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d14",
+   "split": "dev",
+   "text": "عايز ٣ كراتين شاحن تايب سي ٦٥ وات ب ٥٥٠ 🙏",
+   "lines": [
+    {
+     "name": "شاحن تايب سي 65 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 550
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d15",
+   "split": "dev",
+   "text": "الكمية ١٢ كرتونة سماعة JBL بـ ١٤٠٠",
+   "lines": [
+    {
+     "name": "سماعة JBL",
+     "qty": 12,
+     "unit": "carton",
+     "unitPrice": 1400
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d16",
+   "split": "dev",
+   "text": "٤ × ٢٥٠ كابل لايتنينج\n٢ × ٤٠٠ جراب ايباد",
+   "lines": [
+    {
+     "name": "كابل لايتنينج",
+     "qty": 4,
+     "unit": null,
+     "unitPrice": 250
+    },
+    {
+     "name": "جراب ايباد",
+     "qty": 2,
+     "unit": null,
+     "unitPrice": 400
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d17",
+   "split": "dev",
+   "text": "IP14 شاشة ٥ بـ ٧٥٠",
+   "lines": [
+    {
+     "name": "IP14 شاشة",
+     "qty": 5,
+     "unit": null,
+     "unitPrice": 750
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d18",
+   "split": "dev",
+   "text": "٣ علب شاحن ٢٠ وات ب ١٨٠\n٢ كرتونة وصلة تايب سي ب ٤٥٠\nالاجمالي ١٤٤٠",
+   "lines": [
+    {
+     "name": "شاحن 20 وات",
+     "qty": 3,
+     "unit": "box",
+     "unitPrice": 180
+    },
+    {
+     "name": "وصلة تايب سي",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d19",
+   "split": "dev",
+   "text": "٢ دستة جراب سامسونج، الدستة بـ ٢٢٠",
+   "lines": [
+    {
+     "name": "جراب سامسونج",
+     "qty": 2,
+     "unit": "dozen",
+     "unitPrice": 220
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "d20",
+   "split": "dev",
+   "text": "ابعتلي الأسعار الجديدة لما تنزل",
+   "lines": [],
+   "note": "كلام من غير بند"
+  },
+  {
+   "id": "t01",
+   "split": "test",
+   "text": "السلام عليكم ورحمة الله\nمطلوب ٥ كراتين شاحن ايفون ٢٠ وات بـ ٥٢٠ جنيه\nو ٣ باكيت كابل تايب سي ب ٩٠",
+   "lines": [
+    {
+     "name": "شاحن ايفون 20 وات",
+     "qty": 5,
+     "unit": "carton",
+     "unitPrice": 520
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 3,
+     "unit": "pack",
+     "unitPrice": 90
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t02",
+   "split": "test",
+   "text": "6 carton power bank 20000 b 700\n4 box charger 25w 150 egp",
+   "lines": [
+    {
+     "name": "power bank 20000",
+     "qty": 6,
+     "unit": "carton",
+     "unitPrice": 700
+    },
+    {
+     "name": "charger 25w",
+     "qty": 4,
+     "unit": "box",
+     "unitPrice": 150
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t03",
+   "split": "test",
+   "text": "اتنين كرتونة راوتر TP-Link بـ ١٦٠٠\nعشرة علب كابل شبكة ٢٥٠",
+   "lines": [
+    {
+     "name": "راوتر TP-Link",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 1600
+    },
+    {
+     "name": "كابل شبكة",
+     "qty": 10,
+     "unit": "box",
+     "unitPrice": 250
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t04",
+   "split": "test",
+   "text": "محتاجين ٣ دستة سكرين نوت ١٠ بـ ١٨٠، ٢ كرتونة بطارية ايفون ١١ بـ ٦٥٠، و ٥ باكيت شاحن ٣٠ وات بـ ١١٠",
+   "lines": [
+    {
+     "name": "سكرين نوت 10",
+     "qty": 3,
+     "unit": "dozen",
+     "unitPrice": 180
+    },
+    {
+     "name": "بطارية ايفون 11",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 650
+    },
+    {
+     "name": "شاحن 30 وات",
+     "qty": 5,
+     "unit": "pack",
+     "unitPrice": 110
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t05",
+   "split": "test",
+   "text": "كرتونة شاشة تلفزيون ٣٢ بوصة بـ ٣٢٠٠\nنص كرتونة ريموت بـ ١٥٠",
+   "lines": [
+    {
+     "name": "شاشة تلفزيون 32 بوصة",
+     "qty": 1,
+     "unit": "carton",
+     "unitPrice": 3200
+    },
+    {
+     "name": "ريموت",
+     "qty": 0.5,
+     "unit": "carton",
+     "unitPrice": 150
+    }
+   ],
+   "note": "الكرتونة من غير رقم معناها واحدة"
+  },
+  {
+   "id": "t06",
+   "split": "test",
+   "text": "٣ كراتين لمبة ليد ٩ وات ب ٢٤٠\n١٠ علب فيشة ٢ برونج ب ٥٥\nالاجمالي ١٢٧٠",
+   "lines": [
+    {
+     "name": "لمبة ليد 9 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 240
+    },
+    {
+     "name": "فيشة 2 برونج",
+     "qty": 10,
+     "unit": "box",
+     "unitPrice": 55
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t07",
+   "split": "test",
+   "text": "٢ كرتونة سماعة بلوتوث TWS بـ ٩٥٠ ولا ١٠٠٠؟",
+   "lines": [
+    {
+     "name": "سماعة بلوتوث TWS",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": null
+    }
+   ],
+   "note": "السعر مش محسوم"
+  },
+  {
+   "id": "t08",
+   "split": "test",
+   "text": "LG-2000 شاشة ٢ بـ ١٥٠٠\n١ علبة كابل HDMI ٣ متر",
+   "lines": [
+    {
+     "name": "LG-2000 شاشة",
+     "qty": 2,
+     "unit": null,
+     "unitPrice": 1500
+    },
+    {
+     "name": "كابل HDMI 3 متر",
+     "qty": 1,
+     "unit": "box",
+     "unitPrice": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t09",
+   "split": "test",
+   "text": "عايز ٢ كرتونة مروحة استاند ٤٠٠ جنيه، و ٣ كرتونة مروحة سقف ١٢٠٠ جنيه",
+   "lines": [
+    {
+     "name": "مروحة استاند",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 400
+    },
+    {
+     "name": "مروحة سقف",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 1200
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t10",
+   "split": "test",
+   "text": "بعتلك صورة الطلبية، راجعها وقولي",
+   "lines": [],
+   "note": "الطلب في صورة مش في النص"
+  },
+  {
+   "id": "t11",
+   "split": "test",
+   "text": "٤ كراتين باور بانك انكر ٢٠٠٠٠ ب ٨٥٠\n٢ علب شاحن انكر ٦٥ وات ب ٤٢٠\nمقدم ١٠٠٠ والباقي عند الاستلام",
+   "lines": [
+    {
+     "name": "باور بانك انكر 20000",
+     "qty": 4,
+     "unit": "carton",
+     "unitPrice": 850
+    },
+    {
+     "name": "شاحن انكر 65 وات",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 420
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t12",
+   "split": "test",
+   "text": "٣ شكارة كابل سويدي ٢٠٠\n٥ رول سلك ١.٥ ب ٧٥٠",
+   "lines": [
+    {
+     "name": "كابل سويدي",
+     "qty": 3,
+     "unit": "sack",
+     "unitPrice": 200
+    },
+    {
+     "name": "سلك 1.5",
+     "qty": 5,
+     "unit": "roll",
+     "unitPrice": 750
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t13",
+   "split": "test",
+   "text": "مطلوب ١٢ علبة جراب ايفون ١٥ بـ ٦٥ جنيه للعلبة",
+   "lines": [
+    {
+     "name": "جراب ايفون 15",
+     "qty": 12,
+     "unit": "box",
+     "unitPrice": 65
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t14",
+   "split": "test",
+   "text": "٢ كرتونة شاحن ٢٥ وات ٤٥٠\n٣ كرتونة شاحن ٤٥ وات ٦٥٠",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 450
+    },
+    {
+     "name": "شاحن 45 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 650
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t15",
+   "split": "test",
+   "text": "خمسة كراتين شاشة سامسونج A15 بـ ٢١٠٠ جنيه",
+   "lines": [
+    {
+     "name": "شاشة سامسونج A15",
+     "qty": 5,
+     "unit": "carton",
+     "unitPrice": 2100
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t16",
+   "split": "test",
+   "text": "عندك كام كرتونة شاحن ٢٥ وات؟ عايز ٣",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 3,
+     "unit": null,
+     "unitPrice": null
+    }
+   ],
+   "note": "سؤال وجواب في نفس الرسالة"
+  },
+  {
+   "id": "t17",
+   "split": "test",
+   "text": "لو سمحت عايز ١٠ باكيت جراب شفاف ٥ جنيه",
+   "lines": [
+    {
+     "name": "جراب شفاف",
+     "qty": 10,
+     "unit": "pack",
+     "unitPrice": 5
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t18",
+   "split": "test",
+   "text": "٢ كرتونة مكواة بخار ٧٥٠\n٦ علب مروحة ٣٢٠\nالشحن ١٥٠\nالاجمالي ٣٥٧٠",
+   "lines": [
+    {
+     "name": "مكواة بخار",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 750
+    },
+    {
+     "name": "مروحة",
+     "qty": 6,
+     "unit": "box",
+     "unitPrice": 320
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t19",
+   "split": "test",
+   "text": "١ دستة سماعة ايربودز ٢ بـ ٢٤٠٠ جنيه",
+   "lines": [
+    {
+     "name": "سماعة ايربودز 2",
+     "qty": 1,
+     "unit": "dozen",
+     "unitPrice": 2400
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "t20",
+   "split": "test",
+   "text": "٣ كراتين شاشة ايباد اير ٤ بـ ١٨٠٠\nوالفواتير القديمة لسه ماوصلتش",
+   "lines": [
+    {
+     "name": "شاشة ايباد اير 4",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 1800
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f01",
+   "split": "final",
+   "text": "السلام عليكم\n٤ كراتين شاحن ٢٥ وات @ ١٨٠\n٢ علب كابل ١ متر بـ ٤٥\nالاجمالي ٨١٠",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 4,
+     "unit": "carton",
+     "unitPrice": 180
+    },
+    {
+     "name": "كابل 1 متر",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 45
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f02",
+   "split": "final",
+   "text": "١٢ كرتونة × ٤٥٠ شاحن سامسونج",
+   "lines": [
+    {
+     "name": "شاحن سامسونج",
+     "qty": 12,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f03",
+   "split": "final",
+   "text": "عاوز ٣ كراتين لمبة ٩ وات ٢٤٠ جنيه للكرتونة",
+   "lines": [
+    {
+     "name": "لمبة 9 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 240
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f04",
+   "split": "final",
+   "text": "٢ كرتونة مروحة ١٨ بوصة ١٢٥٠\nدستة جراب ٢٤٠",
+   "lines": [
+    {
+     "name": "مروحة 18 بوصة",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 1250
+    },
+    {
+     "name": "جراب",
+     "qty": 1,
+     "unit": "dozen",
+     "unitPrice": 240
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f05",
+   "split": "final",
+   "text": "٥ كراتين شاشة A15 سعر ٢١٠٠",
+   "lines": [
+    {
+     "name": "شاشة A15",
+     "qty": 5,
+     "unit": "carton",
+     "unitPrice": 2100
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f06",
+   "split": "final",
+   "text": "محتاج ١٠ علب جراب شفاف ٧ جنيه و ٥ علب كابل تايب سي ٣٥",
+   "lines": [
+    {
+     "name": "جراب شفاف",
+     "qty": 10,
+     "unit": "box",
+     "unitPrice": 7
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 5,
+     "unit": "box",
+     "unitPrice": 35
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f07",
+   "split": "final",
+   "text": "٣ كراتين باور بانك 20000 بـ ٧٥٠\n٢ كرتونة سماعة TWS-F9 بـ ٩٥٠\nمقدم ٢٠٠٠ والباقي عند التسليم",
+   "lines": [
+    {
+     "name": "باور بانك 20000",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 750
+    },
+    {
+     "name": "سماعة TWS-F9",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 950
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f08",
+   "split": "final",
+   "text": "كرتونة ونص مكواة بخار ٦٥٠",
+   "lines": [
+    {
+     "name": "مكواة بخار",
+     "qty": 1.5,
+     "unit": "carton",
+     "unitPrice": 650
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f09",
+   "split": "final",
+   "text": "٢ كرتونة شاشة ايباد اير ٤ بـ ١٨٠٠\n٣ علب ريموت ١٢٠\nالشحن ١٠٠",
+   "lines": [
+    {
+     "name": "شاشة ايباد اير 4",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 1800
+    },
+    {
+     "name": "ريموت",
+     "qty": 3,
+     "unit": "box",
+     "unitPrice": 120
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f10",
+   "split": "final",
+   "text": "بعتلك الطلبية على الصورة",
+   "lines": [],
+   "note": "الطلب في صورة"
+  },
+  {
+   "id": "f11",
+   "split": "final",
+   "text": "٤ شكاير كابل شبكة ٣٠٠\n٥ رول سلك ٢ ب ٨٠٠",
+   "lines": [
+    {
+     "name": "كابل شبكة",
+     "qty": 4,
+     "unit": "sack",
+     "unitPrice": 300
+    },
+    {
+     "name": "سلك 2",
+     "qty": 5,
+     "unit": "roll",
+     "unitPrice": 800
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f12",
+   "split": "final",
+   "text": "اتنين دستة ساعة كاسيو ٣٦٠٠ جنيه",
+   "lines": [
+    {
+     "name": "ساعة كاسيو",
+     "qty": 2,
+     "unit": "dozen",
+     "unitPrice": 3600
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f13",
+   "split": "final",
+   "text": "١ كرتونة ريسيفر ٤K ١٬٢٠٠ ج.م\n٢ كرتونة رسيفر HD ٨٠٠ ج.م",
+   "lines": [
+    {
+     "name": "ريسيفر 4K",
+     "qty": 1,
+     "unit": "carton",
+     "unitPrice": 1200
+    },
+    {
+     "name": "رسيفر HD",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 800
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f14",
+   "split": "final",
+   "text": "٣ كراتين شاحن ٢٠ وات ١٨٠ ولا ١٩٠؟",
+   "lines": [
+    {
+     "name": "شاحن 20 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": null
+    }
+   ],
+   "note": "السعر مش محسوم"
+  },
+  {
+   "id": "f15",
+   "split": "final",
+   "text": "٦ علب وصلة USB-C ٥٥ جنيه\n٤ علب وصلة HDMI ٧٥ جنيه\nالاجمالي ٦٣٠",
+   "lines": [
+    {
+     "name": "وصلة USB-C",
+     "qty": 6,
+     "unit": "box",
+     "unitPrice": 55
+    },
+    {
+     "name": "وصلة HDMI",
+     "qty": 4,
+     "unit": "box",
+     "unitPrice": 75
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f16",
+   "split": "final",
+   "text": "عايز ٢ كرتونة فيشة ٣ برونج ٤٥",
+   "lines": [
+    {
+     "name": "فيشة 3 برونج",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 45
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f17",
+   "split": "final",
+   "text": "١٠ باكيت جراب ايفون ١٥ بـ ٦٥",
+   "lines": [
+    {
+     "name": "جراب ايفون 15",
+     "qty": 10,
+     "unit": "pack",
+     "unitPrice": 65
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f18",
+   "split": "final",
+   "text": "٣ كراتين لمبات ليد ١٢ وات ٢٢٠\nخمس علب كابل تايب سي ٤٠",
+   "lines": [
+    {
+     "name": "لمبات ليد 12 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 220
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 5,
+     "unit": "box",
+     "unitPrice": 40
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f19",
+   "split": "final",
+   "text": "٢ كرتونة بطارية ايفون ١١ بـ ٦٥٠ جنيه\n٣ دستة سكرين نوت ١٠ بـ ١٨٠",
+   "lines": [
+    {
+     "name": "بطارية ايفون 11",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 650
+    },
+    {
+     "name": "سكرين نوت 10",
+     "qty": 3,
+     "unit": "dozen",
+     "unitPrice": 180
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "f20",
+   "split": "final",
+   "text": "٧ كراتين سماعة بلوتوث ٩٠٠\n٢ كرتونة مروحة استاند ٤٠٠\nملاحظة: التسليم يوم الخميس",
+   "lines": [
+    {
+     "name": "سماعة بلوتوث",
+     "qty": 7,
+     "unit": "carton",
+     "unitPrice": 900
+    },
+    {
+     "name": "مروحة استاند",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 400
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "h01",
+   "split": "hard",
+   "text": "السلام عليكم لو سمحت عايز ٣ كراتين شاحن ٢٥ وات بـ ٤٥٠ و٢ علب كابل تايب سي بـ ٦٠ وكمان ٥ باكيت جراب بـ ٣٥",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 60
+    },
+    {
+     "name": "جراب",
+     "qty": 5,
+     "unit": "pack",
+     "unitPrice": 35
+    }
+   ],
+   "note": "كله في سطر واحد من غير فواصل"
+  },
+  {
+   "id": "h02",
+   "split": "hard",
+   "text": "اه صباح الخير يا استاذ محمد كنت عايز اقولك اننا محتاجين ٤ كراتين من الشاحن ابو ٢٥ وات وسعرها كان ٤٥٠ المرة اللي فاتت ياريت نفس السعر",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 4,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": "تفريغ فويس نوت"
+  },
+  {
+   "id": "h03",
+   "split": "hard",
+   "text": "٢ كرتونة سماعة ٩٥٠و٣ علب كابل ٦٠",
+   "lines": [
+    {
+     "name": "سماعة",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 950
+    },
+    {
+     "name": "كابل",
+     "qty": 3,
+     "unit": "box",
+     "unitPrice": 60
+    }
+   ],
+   "note": "الواو ملزوقة في الرقم اللي بعدها"
+  },
+  {
+   "id": "h04",
+   "split": "hard",
+   "text": "محتاج ٦ من الكرتونة شاحن ٢٥ وات ٣٥٠ جنيه",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 6,
+     "unit": "carton",
+     "unitPrice": 350
+    }
+   ],
+   "note": "الوحدة جاية قبل الرقم"
+  },
+  {
+   "id": "h05",
+   "split": "hard",
+   "text": "٣ كراتين شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": "فيه خصم بالسالب مش في الفاتورة"
+  },
+  {
+   "id": "h06",
+   "split": "hard",
+   "text": "٢ كرتونة سماعة بـ ٢٥ دولار",
+   "lines": [
+    {
+     "name": "سماعة",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": null
+    }
+   ],
+   "note": "السعر بالدولار مش بالجنيه"
+  },
+  {
+   "id": "h07",
+   "split": "hard",
+   "text": "٣ أو ٤ كراتين شاحن ٢٥ وات",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": null,
+     "unit": "carton",
+     "unitPrice": null
+    }
+   ],
+   "note": "الكمية مش محسومة"
+  },
+  {
+   "id": "h08",
+   "split": "hard",
+   "text": "٣ كراتين شاحن و كابل تايب سي ٤٥٠",
+   "lines": [
+    {
+     "name": "شاحن و كابل تايب سي",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": "صنفين في بند واحد"
+  },
+  {
+   "id": "h09",
+   "split": "hard",
+   "text": "3 كراتين شاحن 25 وات 450",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    }
+   ],
+   "note": "أرقام لاتينية وعربي"
+  },
+  {
+   "id": "h10",
+   "split": "hard",
+   "text": "الطلب:\n١- شاحن ٢٥ وات - ٣ كراتين - ٤٥٠\n٢- كابل تايب سي - ٢ علب - ٦٠\n٣- جراب شفاف - ٥ باكيت - ٣٥",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 450
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": 2,
+     "unit": "box",
+     "unitPrice": 60
+    },
+    {
+     "name": "جراب شفاف",
+     "qty": 5,
+     "unit": "pack",
+     "unitPrice": 35
+    }
+   ],
+   "note": "الطلب متنسّق بشرطات"
+  },
+  {
+   "id": "h11",
+   "split": "hard",
+   "text": "شاحن ٢٥ وات ٣٠٠\nكابل تايب سي ٥٠",
+   "lines": [
+    {
+     "name": "شاحن 25 وات",
+     "qty": null,
+     "unit": null,
+     "unitPrice": 300
+    },
+    {
+     "name": "كابل تايب سي",
+     "qty": null,
+     "unit": null,
+     "unitPrice": 50
+    }
+   ],
+   "note": "مفيش كميات ولا وحدات"
+  },
+  {
+   "id": "h12",
+   "split": "hard",
+   "text": "٢ كرتونة شاشة تلفزيون ٣٢ بوصة بـ ٣٢٠٠ جنيه + ٣ كراتين ريموت ١٥٠ جنيه",
+   "lines": [
+    {
+     "name": "شاشة تلفزيون 32 بوصة",
+     "qty": 2,
+     "unit": "carton",
+     "unitPrice": 3200
+    },
+    {
+     "name": "ريموت",
+     "qty": 3,
+     "unit": "carton",
+     "unitPrice": 150
+    }
+   ],
+   "note": "بينهم + مش و"
+  }
+ ]
+}

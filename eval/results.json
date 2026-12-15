@@ -1,0 +1,2119 @@
+{
+ "summary": {
+  "generatedAt": "2026-12-15T03:06:46.183Z",
+  "headline": "final",
+  "cases": 72,
+  "splits": {
+   "dev": {
+    "fields": {
+     "name": {
+      "correct": 30,
+      "wrong": 0,
+      "total": 30,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "qty": {
+      "correct": 29,
+      "wrong": 0,
+      "total": 29,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "unit": {
+      "correct": 23,
+      "wrong": 0,
+      "total": 23,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "unitPrice": {
+      "correct": 27,
+      "wrong": 0,
+      "total": 27,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     }
+    },
+    "overall": {
+     "correct": 109,
+     "total": 109,
+     "accuracy": 1,
+     "silent": 0,
+     "caught": 0
+    },
+    "refusals": {
+     "correct": 11,
+     "total": 11,
+     "invented": 0,
+     "accuracy": 1
+    },
+    "lines": {
+     "truth": 30,
+     "parsed": 30,
+     "matched": 30
+    }
+   },
+   "test": {
+    "fields": {
+     "name": {
+      "correct": 32,
+      "wrong": 0,
+      "total": 32,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "qty": {
+      "correct": 31,
+      "wrong": 1,
+      "total": 32,
+      "silent": 0,
+      "caught": 1,
+      "accuracy": 0.96875
+     },
+     "unit": {
+      "correct": 30,
+      "wrong": 0,
+      "total": 30,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "unitPrice": {
+      "correct": 29,
+      "wrong": 0,
+      "total": 29,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     }
+    },
+    "overall": {
+     "correct": 122,
+     "total": 123,
+     "accuracy": 0.991869918699187,
+     "silent": 0,
+     "caught": 1
+    },
+    "refusals": {
+     "correct": 3,
+     "total": 5,
+     "invented": 2,
+     "accuracy": 0.6
+    },
+    "lines": {
+     "truth": 32,
+     "parsed": 32,
+     "matched": 32
+    }
+   },
+   "final": {
+    "fields": {
+     "name": {
+      "correct": 30,
+      "wrong": 0,
+      "total": 30,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "qty": {
+      "correct": 30,
+      "wrong": 0,
+      "total": 30,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "unit": {
+      "correct": 30,
+      "wrong": 0,
+      "total": 30,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     },
+     "unitPrice": {
+      "correct": 29,
+      "wrong": 0,
+      "total": 29,
+      "silent": 0,
+      "caught": 0,
+      "accuracy": 1
+     }
+    },
+    "overall": {
+     "correct": 119,
+     "total": 119,
+     "accuracy": 1,
+     "silent": 0,
+     "caught": 0
+    },
+    "refusals": {
+     "correct": 1,
+     "total": 1,
+     "invented": 0,
+     "accuracy": 1
+    },
+    "lines": {
+     "truth": 30,
+     "parsed": 30,
+     "matched": 30
+    }
+   },
+   "hard": {
+    "fields": {
+     "name": {
+      "correct": 5,
+      "wrong": 14,
+      "total": 19,
+      "silent": 7,
+      "caught": 7,
+      "accuracy": 0.2631578947368421
+     },
+     "qty": {
+      "correct": 8,
+      "wrong": 8,
+      "total": 16,
+      "silent": 0,
+      "caught": 8,
+      "accuracy": 0.5
+     },
+     "unit": {
+      "correct": 10,
+      "wrong": 7,
+      "total": 17,
+      "silent": 0,
+      "caught": 7,
+      "accuracy": 0.5882352941176471
+     },
+     "unitPrice": {
+      "correct": 4,
+      "wrong": 13,
+      "total": 17,
+      "silent": 0,
+      "caught": 13,
+      "accuracy": 0.23529411764705882
+     }
+    },
+    "overall": {
+     "correct": 27,
+     "total": 69,
+     "accuracy": 0.391304347826087,
+     "silent": 7,
+     "caught": 35
+    },
+    "refusals": {
+     "correct": 3,
+     "total": 7,
+     "invented": 4,
+     "accuracy": 0.42857142857142855
+    },
+    "lines": {
+     "truth": 19,
+     "parsed": 15,
+     "matched": 12
+    }
+   },
+   "all": {
+    "fields": {
+     "name": {
+      "correct": 97,
+      "wrong": 14,
+      "total": 111,
+      "silent": 7,
+      "caught": 7,
+      "accuracy": 0.8738738738738738
+     },
+     "qty": {
+      "correct": 98,
+      "wrong": 9,
+      "total": 107,
+      "silent": 0,
+      "caught": 9,
+      "accuracy": 0.9158878504672897
+     },
+     "unit": {
+      "correct": 93,
+      "wrong": 7,
+      "total": 100,
+      "silent": 0,
+      "caught": 7,
+      "accuracy": 0.93
+     },
+     "unitPrice": {
+      "correct": 89,
+      "wrong": 13,
+      "total": 102,
+      "silent": 0,
+      "caught": 13,
+      "accuracy": 0.8725490196078431
+     }
+    },
+    "overall": {
+     "correct": 377,
+     "total": 420,
+     "accuracy": 0.8976190476190476,
+     "silent": 7,
+     "caught": 36
+    },
+    "refusals": {
+     "correct": 18,
+     "total": 24,
+     "invented": 6,
+     "accuracy": 0.75
+    },
+    "lines": {
+     "truth": 111,
+     "parsed": 107,
+     "matched": 104
+    }
+   }
+  }
+ },
+ "perCase": [
+  {
+   "id": "d01",
+   "split": "dev",
+   "truthLines": 3,
+   "parsedLines": 3,
+   "failures": []
+  },
+  {
+   "id": "d02",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d03",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d04",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d05",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d06",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d07",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d08",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d09",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d10",
+   "split": "dev",
+   "truthLines": 0,
+   "parsedLines": 0,
+   "failures": []
+  },
+  {
+   "id": "d11",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d12",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d13",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d14",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d15",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d16",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d17",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d18",
+   "split": "dev",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "d19",
+   "split": "dev",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "d20",
+   "split": "dev",
+   "truthLines": 0,
+   "parsedLines": 0,
+   "failures": []
+  },
+  {
+   "id": "t01",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t02",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t03",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t04",
+   "split": "test",
+   "truthLines": 3,
+   "parsedLines": 3,
+   "failures": []
+  },
+  {
+   "id": "t05",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t06",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t07",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "t08",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t09",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t10",
+   "split": "test",
+   "truthLines": 0,
+   "parsedLines": 0,
+   "failures": []
+  },
+  {
+   "id": "t11",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t12",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t13",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "t14",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t15",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "t16",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "t18",
+   "split": "test",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "t19",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "t20",
+   "split": "test",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f01",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f02",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f03",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f04",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f05",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f06",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f07",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f08",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f09",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f10",
+   "split": "final",
+   "truthLines": 0,
+   "parsedLines": 0,
+   "failures": []
+  },
+  {
+   "id": "f11",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f12",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f13",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f14",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f15",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f16",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f17",
+   "split": "final",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "f18",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f19",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "f20",
+   "split": "final",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": []
+  },
+  {
+   "id": "h01",
+   "split": "hard",
+   "truthLines": 3,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 5,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 5,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "pack",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "pack",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 3,
+     "got": 1,
+     "extra": [
+      "السلام عليكم لو سمحت عايز ٣ كراتين شاحن ٢٥ وات بـ ٤٥٠ و٢ علب كابل تايب سي بـ ٦٠ وكمان ٥ باكيت جراب بـ ٣٥"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 4,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 4,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 1,
+     "got": 1,
+     "extra": [
+      "اه صباح الخير يا استاذ محمد كنت عايز اقولك اننا محتاجين ٤ كراتين من الشاحن ابو ٢٥ وات وسعرها كان ٤٥٠ المرة اللي فاتت ياريت نفس السعر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "split": "hard",
+   "truthLines": 2,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 950,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 950,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 2,
+     "got": 1,
+     "extra": [
+      "٢ كرتونة سماعة ٩٥٠و٣ علب كابل ٦٠"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "٦ شاحن ٢٥ وات",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "٦ شاحن ٢٥ وات",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "qty",
+     "truth": 6,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 6,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": "سماعة دولار",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": "سماعة دولار",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "h08",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "h09",
+   "split": "hard",
+   "truthLines": 1,
+   "parsedLines": 1,
+   "failures": []
+  },
+  {
+   "id": "h10",
+   "split": "hard",
+   "truthLines": 3,
+   "parsedLines": 3,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "١- شاحن ٢٥ وات - - ٤٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "١- شاحن ٢٥ وات - - ٤٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": "٢- كابل تايب سي - - ٦٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": "٢- كابل تايب سي - - ٦٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب شفاف",
+     "got": "٣- جراب شفاف - - ٣٥",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "جراب شفاف",
+     "got": "٣- جراب شفاف - - ٣٥",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "split": "hard",
+   "truthLines": 2,
+   "parsedLines": 2,
+   "failures": [
+    {
+     "field": "unitPrice",
+     "truth": 300,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 300,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 50,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 50,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "split": "hard",
+   "truthLines": 2,
+   "parsedLines": 1,
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاشة تلفزيون 32 بوصة",
+     "got": "شاشة تلفزيون ٣٢ بوصة + ٣ كراتين ريموت ١٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاشة تلفزيون 32 بوصة",
+     "got": "شاشة تلفزيون ٣٢ بوصة + ٣ كراتين ريموت ١٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "ريموت",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "ريموت",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 150,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 150,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  }
+ ],
+ "failures": [
+  {
+   "id": "t16",
+   "split": "test",
+   "text": "عندك كام كرتونة شاحن ٢٥ وات؟ عايز ٣",
+   "failures": [
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "split": "hard",
+   "text": "السلام عليكم لو سمحت عايز ٣ كراتين شاحن ٢٥ وات بـ ٤٥٠ و٢ علب كابل تايب سي بـ ٦٠ وكمان ٥ باكيت جراب بـ ٣٥",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 5,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 5,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "pack",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "pack",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 3,
+     "got": 1,
+     "extra": [
+      "السلام عليكم لو سمحت عايز ٣ كراتين شاحن ٢٥ وات بـ ٤٥٠ و٢ علب كابل تايب سي بـ ٦٠ وكمان ٥ باكيت جراب بـ ٣٥"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "split": "hard",
+   "text": "اه صباح الخير يا استاذ محمد كنت عايز اقولك اننا محتاجين ٤ كراتين من الشاحن ابو ٢٥ وات وسعرها كان ٤٥٠ المرة اللي فاتت ياريت نفس السعر",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 4,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 4,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 1,
+     "got": 1,
+     "extra": [
+      "اه صباح الخير يا استاذ محمد كنت عايز اقولك اننا محتاجين ٤ كراتين من الشاحن ابو ٢٥ وات وسعرها كان ٤٥٠ المرة اللي فاتت ياريت نفس السعر"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "split": "hard",
+   "text": "٢ كرتونة سماعة ٩٥٠و٣ علب كابل ٦٠",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 2,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 950,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 950,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "box",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "lines",
+     "truth": 2,
+     "got": 1,
+     "extra": [
+      "٢ كرتونة سماعة ٩٥٠و٣ علب كابل ٦٠"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "split": "hard",
+   "text": "محتاج ٦ من الكرتونة شاحن ٢٥ وات ٣٥٠ جنيه",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "٦ شاحن ٢٥ وات",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "٦ شاحن ٢٥ وات",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "qty",
+     "truth": 6,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 6,
+     "got": 1,
+     "confidence": 0.65,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "split": "hard",
+   "text": "٣ كراتين شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "شاحن ٢٥ وات ٤٥٠ عليهم خصم ١٠٪",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "split": "hard",
+   "text": "٢ كرتونة سماعة بـ ٢٥ دولار",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": "سماعة دولار",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "سماعة",
+     "got": "سماعة دولار",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "split": "hard",
+   "text": "الطلب:\n١- شاحن ٢٥ وات - ٣ كراتين - ٤٥٠\n٢- كابل تايب سي - ٢ علب - ٦٠\n٣- جراب شفاف - ٥ باكيت - ٣٥",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "١- شاحن ٢٥ وات - - ٤٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاحن 25 وات",
+     "got": "١- شاحن ٢٥ وات - - ٤٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 450,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": "٢- كابل تايب سي - - ٦٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "كابل تايب سي",
+     "got": "٢- كابل تايب سي - - ٦٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 60,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "جراب شفاف",
+     "got": "٣- جراب شفاف - - ٣٥",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "جراب شفاف",
+     "got": "٣- جراب شفاف - - ٣٥",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 35,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "split": "hard",
+   "text": "شاحن ٢٥ وات ٣٠٠\nكابل تايب سي ٥٠",
+   "failures": [
+    {
+     "field": "unitPrice",
+     "truth": 300,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 300,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 50,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 50,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "split": "hard",
+   "text": "٢ كرتونة شاشة تلفزيون ٣٢ بوصة بـ ٣٢٠٠ جنيه + ٣ كراتين ريموت ١٥٠ جنيه",
+   "failures": [
+    {
+     "field": "name",
+     "truth": "شاشة تلفزيون 32 بوصة",
+     "got": "شاشة تلفزيون ٣٢ بوصة + ٣ كراتين ريموت ١٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "شاشة تلفزيون 32 بوصة",
+     "got": "شاشة تلفزيون ٣٢ بوصة + ٣ كراتين ريموت ١٥٠",
+     "confidence": 0.7999999999999999,
+     "silent": true
+    },
+    {
+     "field": "name",
+     "truth": "ريموت",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "name",
+     "truth": "ريموت",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "qty",
+     "truth": 3,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unit",
+     "truth": "carton",
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 150,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    },
+    {
+     "field": "unitPrice",
+     "truth": 150,
+     "got": null,
+     "confidence": 0,
+     "silent": false
+    }
+   ]
+  }
+ ]
+}
