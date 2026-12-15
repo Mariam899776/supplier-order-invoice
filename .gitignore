@@ -1,0 +1,4 @@
+node_modules
+.kit-cache
+*.local
+.DS_Store
